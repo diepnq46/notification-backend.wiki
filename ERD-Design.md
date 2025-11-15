@@ -1,7 +1,6 @@
 # Entity Relationship Diagram Design
-<img width="847" alt="image" src="https://github.com/user-attachments/assets/80c6ba8f-bed8-42ba-a4ac-1c16df3a724c" />
+![Notify diagram](https://github.com/user-attachments/assets/1a22572d-fb6f-4840-81db-52b58ed45443)
 
-Link to ERD Source File: https://drive.google.com/file/d/1w3R4XdvJpS9NXa7n-T1uBzw_Vi_TYMjO/view?usp=sharing
 
 # Entity Attributes
 ## 1. **User**
