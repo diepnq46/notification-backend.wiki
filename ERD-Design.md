@@ -161,3 +161,15 @@ Status history for an Email message.
 * `MsgCpEmail` 1\:1 `MsgCpEmailStatus`
 
 ---
+
+## 10. **Employee**
+
+| Field          | Type     | Description                                   |
+| -------------- | -------- | --------------------------------------------- |
+| `id`           | Long     | Primary Key                                   |
+| `employeeCode` | String   | Unique employee code                          |
+| `email`        | String   | Employee email                                |
+| `mobileNumber` | String   | Employee phone number                         |
+| `status`       | Enum     | Status: `ACTIVE`, `INACTIVE`                  |
+| `createdAt`    | DateTime | The time when the employee record was created |
+| `updatedAt`    | DateTime | Last updated timestamp                        |
